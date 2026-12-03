@@ -1,0 +1,11 @@
+[package]
+name = "rustiny-new"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "Scaffold a fresh app from the Rustiny starter"
+
+[[bin]]
+name = "rustiny-new"
+path = "src/main.rs"

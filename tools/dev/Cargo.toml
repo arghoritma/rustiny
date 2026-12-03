@@ -1,0 +1,11 @@
+[package]
+name = "rustiny-dev"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "Dev server lifecycle manager for Rustiny"
+
+[[bin]]
+name = "rustiny-dev"
+path = "src/main.rs"

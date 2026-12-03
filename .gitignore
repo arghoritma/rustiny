@@ -1,0 +1,14 @@
+
+!web/static/app.css
+.DS_Store
+.env
+.fondasi/
+.tools/
+/target/
+data/
+deploy.env
+lcov.info
+web/static/*.*.*
+web/static/manifest.json.playwright-cli/
+node_modules/
+.codebase-memory/
